@@ -3,4 +3,4 @@
 
 ### We registered the suggested improvements in issue tracker in [issue #159](https://github.com/BILD-emat/price-compare-building-materials/issues/159)
 
-### The imporvements were implemented in #159 branch and [Pullrequest #170](https://github.com/BILD-emat/price-compare-building-materials/pull/170)
+### The improvements were implemented in #159 branch and [Pullrequest #170](https://github.com/BILD-emat/price-compare-building-materials/pull/170)
