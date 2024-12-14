@@ -1,4 +1,4 @@
-Verification for - [As a user, I want the search results to be returned in less than 30 seconds to ensure a fast and responsive experience](https://github.com/madiskoivopuu/price-compare-wiki/wiki/User-Stories#nfr5-should-have-as-a-user-i-want-the-search-results-to-be-returned-in-less-than-30-seconds-to-ensure-a-fast-and-responsive-experience-uc-1-uc-2-uc-3).
+# Verification for - [As a user, I want the search results to be returned in less than 30 seconds to ensure a fast and responsive experience](https://github.com/madiskoivopuu/price-compare-wiki/wiki/User-Stories#nfr5-should-have-as-a-user-i-want-the-search-results-to-be-returned-in-less-than-30-seconds-to-ensure-a-fast-and-responsive-experience-uc-1-uc-2-uc-3).
 
 JMeter was used to simulate 8 users doing searches at the same time on the website. The configuration can be found [here](https://github.com/madiskoivopuu/price-compare-wiki/blob/main/ematerjal.jmx).
 
