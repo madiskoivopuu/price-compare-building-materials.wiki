@@ -23,3 +23,5 @@ Also after addressing [customer feedback](https://github.com/madiskoivopuu/price
 ![image](https://github.com/user-attachments/assets/864f7133-1d59-4eb8-b822-fbd774c12d21)
 
 ![image](https://github.com/user-attachments/assets/c17ae93a-12aa-472e-8c93-cdfd087b20bb)
+
+## Note: At the end of iteration 4 feedback from customer was rapidly applied to the UI, as it was in final stage there was no value in including the changes in wiremock prototype but straight in the UI. The difference with iteration 3 prototype lays in layout of filters and the page numbers being both at the top and end of the results list.
