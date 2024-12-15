@@ -1,7 +1,6 @@
 
 ## [Iteration 4 deliverables](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Iteration-4-deliverables-in-wiki)
 ## [Peer review for A10 PERFInda](https://github.com/madiskoivopuu/price-compare-wiki/wiki/Peer-review-for-A10-PERFinda)
-## [Non-functional requirements verification](https://github.com/madiskoivopuu/price-compare-wiki/wiki/Non-functional-requirements-verification)
 
 # e-materjal.ee
 
