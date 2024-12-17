@@ -14,7 +14,7 @@ The architectural design planning process went smoothly, we did not have to reco
 
 The UI design and wiremocking went also quite smoothly, the customer provided us with clear prototype in excel which Aleksander turned into wiremock and was quickly approved by the customer, only few changes were made in later stages.
 
-The coding ...
+Each team member focused on their domain (front-end, back-end, DevOps). Every change had a corresponding issue and branch, but occasionally multiple issues got merged into one branch, which complicated pull requests. Regular code reviews helped us detect bugs and maintain consistent design patterns. Automated unit tests gave immediate feedback when something broke, which minimized manual testing overhead. When code was merged into main branch via a pull request, the application was automatically built into a Docker image and deployed to Amazon Web Services EC2 virtual machine, that was accessible to all members of this project. 
 
 The technical testing was mainly taken care of by the automated tests. Unit tests ensured that backend components behave as expected, if we broke any functionality we saw it immediately from the failing build or pipeline so we did not have to find this out by testing manually or once the broken application was merged to main.
 
