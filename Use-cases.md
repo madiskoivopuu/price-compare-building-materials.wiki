@@ -1,5 +1,5 @@
 ## Use case 1 - (Customer finally decided that it will remain)
-|UC-1|Item Search   ||
+|UC-1|Item Search by keyword ||
 |---|---|---|
 |Related Requirements|[FR1](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/User-Stories#fr1-must-have-as-a-user-i-want-to-use-search-by-keyword-functionality-so-that-in-case-i-am-unsure-which-category-i-am-looking-for-but-know-the-keyword-i-can-still-perform-a-search-link-to-design), [FR2](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/User-Stories#fr2-must-have-as-a-user-i-want-to-view-relevant-info-about-the-search-results-such-as-price-availability-and-location-so-i-can-make-an-informed-decision-about-my-purchase-link-to-design), [FR25](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/User-Stories#fr25-could-have-as-a-user-i-want-the-search-functionality-to-return-both-specific-products-and-their-associated-categories-enabling-me-to-efficiently-locate-either-individual-products-or-explore-relevant-categories-based-on-my-search-criteria), [FR8](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/User-Stories#fr8-must-have-as-a-user-i-want-to-access-a-comprehensive-list-of-available-building-materials-stores-or-as-complete-as-possible-so-that-i-can-find-all-relvant-information-and-deals-directly-on-ematerjalee-without-needing-to-visit-individual-store-websites-manually-ensuring-i-dont-miss-out-any-good-offers-the-list-should-include-the-following-stores), [FR-10](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/User-Stories#fr10-must-have-as-a-user-i-want-the-search-results-to-by-default-be-displayed-sorted-by-price-ascending-so-i-can-easily-find-the-cheapest-products) [NFR1](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/User-Stories/_edit#nfr1-must-have-as-a-user-i-want-it-to-take-less-than-8-clicks-to-search-for-a-product-so-that-it-doesnt-take-too-much-effort), [NFR2](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/User-Stories/_edit#nfr2-must-have-as-a-user-i-want-the-platform-to-always-display-up-to-date-information-that-is-not-older-than-the-moment-when-search-button-was-clicked-regarding-prices-and-availability-to-avoid-confusion-with-outdated-data), [NFR5](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/User-Stories/_edit#nfr5-should-have-as-a-user-i-want-the-search-results-to-be-returned-in-less-than-30-seconds-to-ensure-a-fast-and-responsive-experience), [FR15](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/User-Stories/_edit#fr15-could-have-as-a-user-i-want-the-search-engine-to-recommend-products-based-on-my-search-so-i-can-easily-find-what-im-looking-for-uc-2), [FR16](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/User-Stories/_edit#fr16-must-have-as-a-user-i-want-to-view-for-each-product-the-store-product-name-price-unit-picture-availability-and-link-to-product-so-that-i-have-quick-overview-of-most-important-but-dont-get-overwhelmed-by-lots-of-specific-details-uc-1-uc-2-uc-3), [NFR6](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/User-Stories/_edit#nfr6-could-have-as-a-user-i-want-the-application-to-have-mobile-friendly-version-so-that-i-can-use-the-application-conveniently-on-the-go-while-driving-around-the-city-looking-for-building-materials), [NFR7](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/User-Stories/_edit#nfr7-could-have-as-a-visitor-i-want-system-feedback-about-product-fetching-being-in-progress-so-that-it-gives-an-impression-that-the-application-is-working-and-not-frozen)  |
 |Initiating Actor|Website User|
@@ -68,24 +68,24 @@ The customer searches for "kipsplaat" (or any other keyword) on e-materjal.ee to
 |Preconditions|The user has opened his web browser<br> The user has navigated to the website ematerjal.ee|
 |Postconditions|The user has found a suitable product and has been redirected to the sellers website|
 |Flow of Events for Main Success Scenario, see [figma design](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Wireframe#iteration-3-design-after-adding-location-functionality-and-complete-list-of-categories) for visual overview of UI functionalities|
+|->|User|Selects a category from a list on the website|
+|<-|System|Shows a list of available filters for given category|
 |->|User|The user clicks on the search bar|
 |<-|System|The system highlights the search bar indicating the user's ability to type in a search|
 |->|User|The user types a query into the search bar|
-|->|User|Selects a category from a list on the website|
-|<-|System|Shows a list of available filters for given category|
-|->|User|(OPTIONAL) Chooses a set of filters to find his desired product|
+|->|User|Chooses a set of category specific filters to find his desired product|
 |<-|System|Shows a list of all the products that match the category and filters|
 |->|User|Clicks on a button next to his desired product|
 |<-|System|Redirects the user to the sellers website|
 |Alternative scenarios|
+| -> | User | Selects a category from a list on the website. |
 |->|User|The user clicks on the search bar|
 |<-|System|The system highlights the search bar indicating the user's ability to type in a search|
 |->|User|The user types a query into the search bar for which there are no matches|
-| -> | User | Selects a category from a list on the website. |
 | <- | System | Shows a list of available filters for the given product. |
-| -> | User | (OPTIONAL) Chooses a set of filters to find their desired product. |
+| -> | User | Chooses a set of filters to find their desired product. |
 | -> |User|The user click the 'Search' button|
-| <- | System | Shows a list of all available products in the given category sorted by price ascending. |
+| <- | System | Shows a list of all available products in the given category and corresponding to filters sorted by price ascending. |
 | <- |System|The System displays a blank page|
 
 ### **Testing of Use Case 2:**
