@@ -96,7 +96,7 @@ The customer navigates through e-materjal.ee using categories and filters to fin
 
 #### **Success End Condition:**
 
-- The system displays a list of products that match the selected category and filters.
+- The system displays a list of products that match the selected keyword, category and filters.
 - The customer is successfully redirected to the seller's website.
 
 #### **Failure End Condition:**
@@ -111,7 +111,7 @@ The customer navigates through e-materjal.ee using categories and filters to fin
 1. **Customer:** Selects a category from a list that shows all the available categories on the website.
 2. **System:** Shows a list of all available products in the given category.
 3. **System:** Displays a list of available filters for the products in the selected category.
-4. **Customer:** Chooses a set of filters to refine the product search.
+4. **Customer:** Chooses a set of filters and a keyword to refine the product search.
 5. **System:** Shows a list of products that match both the category and the selected filters.
 6. **Customer:** Clicks on a button next to the desired product.
 7. **System:** Redirects the customer to the seller’s website.
