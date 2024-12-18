@@ -32,6 +32,7 @@ Also the customer constantly business-tested our versions and approved the final
 a. **Team and Collaboration**
 
 - More and longer meetings or communication with the customer in the beginning to more effectively find out what the customer expects and to explain why and what we are able to deliver in the scope of this course.
+- Better explanations to the customer as to why some features can not be implemented. With some features he was very insistent on us developing those, even though it would not be doable within the 600 person hours since it would require too much research and leave no time for other core functionalities.
 
 b. **Project development process**
 
@@ -43,6 +44,7 @@ b. **Project development process**
 
    - CI - setting it up ourselves
    - Elicitating requirements from the customer is always ongoing process- new ideas come up from customer during the process, especially if you make a prototype available to customer they might reconsider some requirements if the have a chance to test out it. Also it is a constant learning process, customers are different.
+   - System (BE/FE) design - during the first few iterations, it was very difficult to imagine how the application would have to be built to accommodate the customer's wanted stores (8 of them) and how to make it easy to add additional stores in the future. However, during iteration 3-4, when we had a better idea of SOLID principles, it made it easier to design a system that can easily be changed and extended.
 
 4. **Customer's opinion**
 
