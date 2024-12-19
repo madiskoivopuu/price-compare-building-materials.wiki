@@ -3,7 +3,7 @@ We held a meeting with our team to discuss which questions should we ask during 
 ![image](https://github.com/user-attachments/assets/acb5dc3e-6181-4af7-a446-39cf50fe79b2)
 
 # Iteration 2
-In iteration 2, I set up the web application to AWS EC2 and implemented automatic Docker image building and pushing to Docker Hub.
+In iteration 2, I set up the web application to AWS EC2 and implemented automatic Docker image building and pushing to Docker Hub. I made a step by step guide how to set up the application to AWS EC2 from a fresh account.
 ![image](https://github.com/user-attachments/assets/bae037b7-c0b0-47f4-9869-e4bc870305f5)
 ![image](https://github.com/user-attachments/assets/39d47b9a-8b1d-4552-9cd4-cf29c5d5b747)
 
