@@ -51,3 +51,6 @@ b. **Project development process**
 - Customer plans to continue developing the product after about a month, add more filters, categories, he said that the technical foundation is in place and needs now business side working
 - Customer wants to meet the team face-to-face to discuss possible involvement in future developments
 - Customer is not yet making the product available from ematerjal.ee domain as he does not want to provide the early version with less functionality to the general public
+
+**Personal summaries**
+* [Jaan](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Summary-%E2%80%90-Jaan)
