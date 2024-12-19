@@ -6,7 +6,7 @@ Aleksander Kattel: Front-end developer, UI and UX designer
 - Iteration 3: front-end developer, UI and UX
 - Iteration 4: front-end developer, UI and UX
 
-Jaan Nigul: Back-end engineer
+Jaan Nigul: Front-end engineer
 - Iteration 1: project plan
 - Iteration 2: frontend engineer
 - Iteration 3: full-stack engineer, release manager
