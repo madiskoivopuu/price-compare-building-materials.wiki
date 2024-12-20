@@ -54,3 +54,4 @@ b. **Project development process**
 
 **Personal summaries**
 * [Jaan](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Summary-%E2%80%90-Jaan)
+* [Mattias](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Summary-%E2%80%90-Mattias)
