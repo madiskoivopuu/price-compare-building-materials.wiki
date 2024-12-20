@@ -167,21 +167,21 @@ For each task there is a GitHub issue. To mark it done, it should pass all the t
 - Goal: All 8 shops are supported, Proof of concept for optional category specific filtering functionality for categories determined by customer, make finding products use multithreading to speed application up, google maps link for locations, fix bugs found in iteration 3, migrate application hosting to customer's AWS account.
 
 - Tasks (final list, if not considering bug fix issues that might rise during Iteration 4)
-    - [#76](../issues/76) Implement search functionality & location parsing for store 'www.puumarket.ee' **(12h/Xh)**
-    - [#77](../issues/77) Implement search functionality & location parsing for store 'www.ehomer.ee' **(12h/Xh)**
-    - [#79](../issues/79) Implement search functionality & location parsing for store 'www.ehituseabc.ee' **(12h/Xh)**
-    - [#80](../issues/79) Implement search functionality & location parsing for store 'www.bauhaus.ee' **(12h/Xh)**
+    - ~~[#76](../issues/76)~~ Implement search functionality & location parsing for store 'www.puumarket.ee' **(12h/Xh)**
+    - ~~[#77](../issues/77)~~ Implement search functionality & location parsing for store 'www.ehomer.ee' **(12h/Xh)**
+    - ~~[#79](../issues/79)~~ Implement search functionality & location parsing for store 'www.ehituseabc.ee' **(12h/Xh)**
+    - ~~[#80](../issues/79)~~ Implement search functionality & location parsing for store 'www.bauhaus.ee' **(12h/Xh)**
     - ~~[#65](../issues/65)~~ Make finding products use multithreading  **(3h/5h)**
-    - [#104](../issues/104) Add Google Maps information for every store location **(0.3h/Xh)**
-    - [#129](../issues/129) Create new endpoint in BE for filtering products with related logic **(16h/Xh)**
-    - [#130](../issues/130) Create category specific filters in FE **(8h/Xh)**
-    - [#131](../issues/131) Expand /categories endpoint to also include filters **(8h/Xh)**
-    - [#116](../issues/116) Set up AWS server with customer, connect it with his dns name ematerjal.ee **(8h/Xh)**
-    - [#107](../issues/107) Add mocking to K-rauta product service related tests **(2h/Xh)**
-    - [#132](../issues/132) Improve KRauta and Bauhof Location fetching time **(4h/Xh)**
-    - [#139](../issues/139) Improve searching by category without keyword **(4h/Xh)**
-    - [#141](../issues/141) "Search in progress" indicator wheel stops to early **(1h/Xh)**
-    - [#142](../issues/142) Clear the search keyword form if a new category is selected **(0.5h/Xh)**
+    - ~~[#104](../issues/104)~~ Add Google Maps information for every store location **(0.3h/Xh)**
+    - ~~[#129](../issues/129)~~ Create new endpoint in BE for filtering products with related logic **(16h/Xh)**
+    - ~~[#130](../issues/130)~~ Create category specific filters in FE **(8h/Xh)**
+    - ~~[#131](../issues/131)~~ Expand /categories endpoint to also include filters **(8h/Xh)**
+    - ~~[#116](../issues/116)~~ Set up AWS server with customer, connect it with his dns name ematerjal.ee **(8h/Xh)**
+    - ~~[#107](../issues/107)~~ Add mocking to K-rauta product service related tests **(2h/Xh)**
+    - ~~[#132](../issues/132)~~ Improve KRauta and Bauhof Location fetching time **(4h/Xh)**
+    - ~~[#139](../issues/139)~~ Improve searching by category without keyword **(4h/Xh)**
+    - ~~[#141](../issues/141)~~ "Search in progress" indicator wheel stops to early **(1h/Xh)**
+    - ~~[#142](../issues/142)~~ Clear the search keyword form if a new category is selected **(0.5h/Xh)**
 
 
    
