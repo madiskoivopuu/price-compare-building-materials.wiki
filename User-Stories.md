@@ -1,6 +1,6 @@
 User stories have been gathered from the customer. The user stories seen here have been read by the customer and he has approved them. 
 
-Every user story is connected to at least one issue, it is possible to find which issues are connected to a specific user story by clicking on 'Issues' tab and typing the functional requirement number (e.g FR1, NFR1) into the search bar.
+Every user story that is must-have is connected to at least one issue, it is possible to find which issues are connected to a specific user story by clicking on 'Issues' tab and typing the functional requirement number (e.g FR1, NFR1) into the search bar.
 
 # Functional Requirements
 
@@ -20,7 +20,7 @@ Every user story is connected to at least one issue, it is possible to find whic
 
 #### **FR5** (Must-have) As a user I want to have different filters for different product categories so I can easily narrow down my search. [Link to design](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Wireframe#design-after-addressing-customer-feedback) [UC-2](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-2)
 
-#### **FR6** (Must-have) As a user I want to filter the search results by the number of units available (e.g., 10 drywall sheets) so that I can confirm the shop has enough stock for my current project needs. [Link to design](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Wireframe#design-after-addressing-customer-feedback)  [UC-2](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-2) [UC-3](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-3)
+#### **FR6** (Could-have) As a user I want to filter the search results by the number of units available (e.g., 10 drywall sheets) so that I can confirm the shop has enough stock for my current project needs. [Link to design](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Wireframe#design-after-addressing-customer-feedback)  [UC-2](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-2) [UC-3](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-3)
 
 
 #### **FR7** (Must-have) As a user I want to filter the search results by location so that I can choose a store close to my project site and reduce travel time. [UC-2](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-2) [UC-3](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-3)
