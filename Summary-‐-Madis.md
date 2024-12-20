@@ -1,5 +1,3 @@
-Summary - Madis
-
 During iteration 1, I helped set up the initial frontend project & brainstorm for questions to ask from the customer. 
 
 At the start of iteration 2, I set up [the initial pipeline](https://github.com/BILD-emat/price-compare-building-materials/pull/52) to build the front- and backend subprojects and run unit tests on them. I also took part of creating the sequence diagram for how the backend application should work.
