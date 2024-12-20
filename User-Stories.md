@@ -47,9 +47,9 @@ www.bauhaus.ee
 
 #### **FR10** (Must-have) As a user I want the search results to by default be displayed sorted by price ascending so I can easily find the cheapest products. [UC-1](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-1---might-be-dropped-after-iteration-3-see-here) [UC-2](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-2) [UC-3](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-3)
 
-#### **FR11** (Should-have) As a user I want to sort search results based on location so I can find products closest to me [UC-3](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-3)
+#### **FR11** (Could-have) As a user I want to sort search results based on location so I can find products closest to me [UC-3](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-3)
 
-#### **FR12** (Should-have) As a user I want to sort search results based on availability so I can find readily available products [UC-3](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-3)
+#### **FR12** (Could-have) As a user I want to sort search results based on availability so I can find readily available products [UC-3](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-3)
 
 #### **FR13** (Must-have) As a user I want to view all the locations and their corresponding stock amounts so that I can decide between different available locations which suits me best. [UC-3](https://github.com/madiskoivopuu/price-compare-building-materials/wiki/Use-cases#use-case-3)
 
