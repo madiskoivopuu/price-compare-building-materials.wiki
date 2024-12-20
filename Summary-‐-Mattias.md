@@ -1,8 +1,8 @@
 # Iteration 1
-In Iteration 1 I was hosting the face-to-face meeting among team members and guiding the process of making the development plans and architerctural decisions, participated in meeting with customer to get information on requirements, worked on refining the requirements into user stories and use cases
+In Iteration 1 I was hosting the face-to-face meeting among team members and guiding the process of making the development plans and architerctural decisions, participated in meeting with customer to get information on requirements, worked on refining the requirements into user stories and use cases, continiously engaged in conversations with customer to find out the requirements.
 
 # Iteration 2
-Dockerized the application and created the readme on how to run the application locally created bauhof service, set up backend and created it's structure, created categories endpoint with underlying logic, search endpoint with underlying services and logic, did some refactoring to make code and structure cleaner
+Dockerized the application and created the readme on how to run the application locally, set up backend and created it's structure, created categories endpoint with underlying logic, search endpoint with underlying services and logic, created bauhof service, did some refactoring to make code and structure cleaner.
 
 ![image](https://github.com/user-attachments/assets/9b519e60-3a5a-459d-a7e1-6b3022452513)
 
@@ -41,7 +41,7 @@ In iteration 3 I implemented an util in each shop logic that filters out irrelev
 
 
 # Iteration 4
-In iteration 4 I implemented 3 new stores: ehituseabc, ehomer and bauhaus, refactored existing krauta and bauhof services to perform better, improved E2E test according to feedback, implemented for category search a feature that checks for defined keywords in search results to make the results more relevant, helped with implementing filtering feature and implementing peer review suggestions, improved again automated tests
+In iteration 4 I implemented fully 3 new stores: ehituseabc, ehomer and bauhaus, refactored existing krauta and bauhof services to perform better (multithreading), improved E2E tests according to feedback, implemented for category search a feature that checks existence of defined keywords in search results to make the results more relevant, helped with implementing filtering feature and implementing peer review suggestions, improved again automated tests.
 
 ![image](https://github.com/user-attachments/assets/5f8a1ace-01f0-476d-bcf7-32b1f7d2a103)
 
