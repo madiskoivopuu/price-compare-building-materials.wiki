@@ -9,4 +9,4 @@ Additionally I integrated extra features for some of these stores when the custo
 - [Improve ESPAK search speed, add category search](https://github.com/BILD-emat/price-compare-building-materials/pull/111)
 - [Give all store locations a Google Maps link](https://github.com/BILD-emat/price-compare-building-materials/pull/153)
 - [Creating the initial filters endpoint in BE](https://github.com/BILD-emat/price-compare-building-materials/pull/164) (mixed commits)
-- [... and various other features & bugfixes, which don't deserve to be brought out separately](https://github.com/BILD-emat/price-compare-building-materials/pulls?q=is%3Apr+is%3Aclosed+author%3Amadiskoivopuu
+- [... and various other features & bugfixes, which don't deserve to be brought out separately](https://github.com/BILD-emat/price-compare-building-materials/pulls?q=is%3Apr+is%3Aclosed+author%3Amadiskoivopuu)
