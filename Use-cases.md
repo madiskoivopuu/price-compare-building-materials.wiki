@@ -48,7 +48,7 @@ The customer searches for "kipsplaat" (or any other keyword) on e-materjal.ee to
 
 ---
 
-### **Extensions:**
+### **Alternative scenarios:**
 
 - **2a.** No stock available for the selected query (e.g., no product with name "kipsplaat" (any other selected keyword) available).
   - **2a1.** System displays an empty page.
@@ -106,7 +106,7 @@ The customer navigates through e-materjal.ee using categories to find a specific
 
 ---
 
-### **Extensions:**
+### **Alternative scenarios:**
 
 - **2a.** No products available in the selected category.
   - **2a1.** Empty search results list is displayed.
@@ -169,7 +169,7 @@ The customer searches for a product "kipsplaat" on e-materjal.ee and checks its 
 9. **System:** Opens a new tab with google maps showing the location of a store
 ---
 
-### **Extensions:**
+### **Alternative scenarios:**
 
 - **6a.** No availability information for the selected product.
   - **6a1.** The system displays a message: "info puudub" (no information)
@@ -234,13 +234,11 @@ The customer after having performed category search applies category specific fi
 
 ---
 
-### **Extensions:**
+### **Alternative scenarios:**
 
-- **2a.** No products available in the selected category.
-- **2a1.** Empty search results list is displayed.
 
-- **3a.** No products match the selected category and filter combination.
-  - **3a1.** Empty search results list is displayed.
+- **4a.** No products match the selected category and filter combination.
+  - **4a1.** Empty search results list is displayed.
 
 ### **Notes**
 - Regression test that all intended categories are available in list and functional.
