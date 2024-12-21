@@ -1,4 +1,4 @@
-1. **What went well**
+### 1. **What went well**
 
 a. **Team and collaboration**
 
@@ -27,7 +27,7 @@ Also the customer constantly business-tested our versions and approved the final
 
 
 
-2. **What should have been done differently**
+### 2. **What should have been done differently**
 
 a. **Team and Collaboration**
 
@@ -40,13 +40,13 @@ b. **Project development process**
 
 
 
-3. **What we learnt**
+### 3. **What we learnt**
 
    - CI - setting it up ourselves
    - Elicitating requirements from the customer is always ongoing process- new ideas come up from customer during the process, especially if you make a prototype available to customer they might reconsider some requirements if the have a chance to test out it. Also it is a constant learning process, customers are different.
    - System (BE/FE) design - during the first few iterations, it was very difficult to imagine how the application would have to be built to accommodate the customer's wanted stores (8 of them) and how to make it easy to add additional stores in the future. However, during iteration 3-4, when we had a better idea of SOLID principles, it made it easier to design a system that can easily be changed and extended.
 
-4. **Customer's opinion**
+### 4. **Customer's opinion**
 
 - Customer plans to continue developing the product after about a month, add more filters, categories, he said that the technical foundation is in place and needs now business side working
 - Customer wants to meet the team face-to-face to discuss possible involvement in future developments
